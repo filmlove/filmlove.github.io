@@ -1,0 +1,22 @@
+body {
+	font-family: arial;
+	.topbar {
+		height: 40px;
+		width: 100%;
+		position: fixed;
+		top: 0;
+		left: 0;
+		border-bottom: 1px solid #cfcfcf;
+		}
+	.topbartext {
+		margin: 0 auto;
+		max-width: 1024px;
+		word-wrap: break-word;
+		}
+	.main {
+		margin: 0 auto;
+		margin-top: 50px;
+		max-width: 1024px;
+		word-wrap: break-word;
+	}
+}
