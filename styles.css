@@ -1,6 +1,8 @@
 body {
+	margin: 0;
 	font-family: arial;
 	.topbar {
+		background-color: white;
 		height: 40px;
 		width: 100%;
 		position: fixed;
@@ -10,12 +12,14 @@ body {
 		}
 	.topbartext {
 		margin: 0 auto;
+		padding-left: 8px;
 		max-width: 1024px;
 		word-wrap: break-word;
 		}
 	.main {
 		margin: 0 auto;
-		margin-top: 50px;
+		margin-top: 48px;
+		padding-left: 8px;
 		max-width: 1024px;
 		word-wrap: break-word;
 	}
